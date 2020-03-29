@@ -34,7 +34,10 @@ spotify-hero::DATABASE=> SELECT * FROM osu;
 
 ## 3. Gestion avec ElasticSearch ? 🔥🔥 
 
-## Annexe: dbdiagram.io
+## Annexe (dbdiagram.io)
+<details open>
+<summary>Code à copier/coller sur <a href="https://dbdiagram.io/d">dbdiagram.io</a> pour obtenir le schéma relationnel</summary><br>
+
 ```sql
 TABLE osu
 {
@@ -85,3 +88,4 @@ Ref: mp3.osu_file > osu.osu_file
 Ref: highscore.osu_file > osu.osu_file
 Ref: highscore.user_uri >  user.user_uri
 ```
+</details>
