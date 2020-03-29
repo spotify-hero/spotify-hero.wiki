@@ -1,4 +1,4 @@
-# Mémo pour la gestion de la base de données 🗃♻️
+# Gestion de la base de données Spotify-Hero 🗃♻️
  
 ## 1. Gestion avec SQLite3 (file-based) 📄🗃 
 ```bash
