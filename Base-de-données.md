@@ -1,4 +1,4 @@
-# Gestion de la base de données Spotify-Hero 🗃♻️
+# Gestion de la database pour Spotify-Hero 🗃♻️
  
 ## 1. Gestion avec SQLite3 (file-based) 📄🗃 
 ```bash
