@@ -1,6 +1,6 @@
-# Mémo pour la gestion de la base de données :card_file_box::recycle:
-
-## 1. Gestion avec SQLite3 (file-based) :page_facing_up::card_file_box:
+# Mémo pour la gestion de la base de données 🗃♻️
+ 
+## 1. Gestion avec SQLite3 (file-based) 📄🗃 
 ```bash
 $ sqlite3 main.db
 > .tables                       # print tables
@@ -12,12 +12,12 @@ $ sqlite3 main.db .dump > dump.sql
 $ sqlite3 backup.db < dump.sql
 ```
 **Pros and cons :**
-- ✔️ _check_mark: tout est contenu dans un fichier
-- :white_check_mark: facile à éditer / remplacer / sauvegarder
-- :x: la database est vulnérable car elle est directement sur le serveur
-- :x: pas d'encryption possible dans la version open-source de sqlite3
+- ✅ tout est contenu dans un fichier
+- ✅ facile à éditer / remplacer / sauvegarder
+- ❌  la database est vulnérable car elle est directement sur le serveur
+- ❌  pas d'encryption possible dans la version open-source de sqlite3
 
-## 2. Gestion avec PostGreSQL :muscle::card_file_box:
+## 2. Gestion avec PostGreSQL 💪🗃 
 ```bash
 # initialisation de Heroku Postgres, installation de pgAdmin
 # on crée la BDD dans pgAdmin, puis on la push
@@ -27,12 +27,12 @@ PS> cat .\\test.sql | heroku pg:psql -a spotify-hero
 PS> heroku pg:psql -a spotify-hero
 spotify-hero::DATABASE=> SELECT * FROM osu;
 ```
-**Pros and cons :**
-- :white_check_mark: +robuste
-- :white_check_mark: database réellement séparée du serveur Node
-- :x: +complexe à mettre en oeuvre
+**Pros and cons:**
+- ✅ +robuste
+- ✅ database réellement séparée du serveur Node
+- ❌ +complexe à mettre en oeuvre
 
-## 3. Gestion avec ElasticSearch ? :fire::fire:
+## 3. Gestion avec ElasticSearch ? 🔥🔥 
 
 ## Annexe: dbdiagram.io
 ```sql
