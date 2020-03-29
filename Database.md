@@ -22,6 +22,7 @@ $ sqlite3 backup.db < dump.sql
 # initialisation de Heroku Postgres, installation de pgAdmin
 # on crée la BDD dans pgAdmin, puis on la push
 PS> pg_dump.exe > test.sql
+PS> heroku pg:reset DATABASE -a spotify-hero            # (si la BDD existe déjà, on peut reset)
 PS> cat .\\test.sql | heroku pg:psql -a spotify-hero
 # on peut aussi se connecter directement avec
 PS> heroku pg:psql -a spotify-hero
